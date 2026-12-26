@@ -1,5 +1,5 @@
 #include <iostream>
-#include "TrieTreeADT.h"
+#include "TrieTreeADT.cpp"
 using namespace std;
 
 Trie::Trie(){
@@ -16,7 +16,7 @@ void Trie::destroySubtree(TrieNodePTR &node){
     }
 }
 
-Trie::Trie(){
+Trie::~Trie(){
     destroySubtree(m_Root);
 }
 
