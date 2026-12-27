@@ -11,6 +11,8 @@ private:
     node* top;
     int size;
 public:
+    stack(const stack &)   = delete;
+    stack& operator=(const stack &) = delete;
     stack(){
         top = nullptr;
         size = 0;
